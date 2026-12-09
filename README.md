@@ -21,3 +21,6 @@ replay dashboard and the Kafka streaming alert monitor.
    Shut them down:       .\run_dashboard.ps1 -Stop
 4. Session start/end discipline: Docker Desktop -> VS Code "Reopen in Container" -> work;
    shut down: stop kernels, quit VS Code, quit Docker Desktop.
+## License
+
+MIT — see [LICENSE](LICENSE).
